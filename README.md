@@ -1,7 +1,7 @@
 # ATM-AND-BANKING-SYSTEM
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240077
+# Name:LAKSHMI PRANAY N
+# Date:17-11-2026
 
 
 # AIM:
@@ -48,6 +48,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="635" height="697" alt="image" src="https://github.com/user-attachments/assets/a856d1fb-df44-4711-b0e0-c85760241cb5" />
 
 
 
@@ -67,6 +68,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="1381" height="823" alt="image" src="https://github.com/user-attachments/assets/1736e0e3-a71c-4f54-80b3-8df1572740b3" />
 
 
 
@@ -76,6 +78,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1237" height="771" alt="image" src="https://github.com/user-attachments/assets/8983081b-bf7a-422e-a74d-e572f79069bf" />
 
 
 
@@ -89,7 +92,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
-
+<img width="1265" height="777" alt="image" src="https://github.com/user-attachments/assets/d04c6427-9d0f-4a53-a1bb-6fc42c9f7b8f" />
 
 
 
@@ -105,6 +108,7 @@ Activity diagrams present a number of benefits to users. Consider creating an ac
 Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
+<img width="727" height="566" alt="image" src="https://github.com/user-attachments/assets/36ee480b-59db-490b-a548-17a478fc2ce8" />
 
 
 
@@ -128,6 +132,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="940" height="745" alt="image" src="https://github.com/user-attachments/assets/632c6631-13e3-42ec-a82f-c23789d6180d" />
 
 
 
